@@ -2,6 +2,8 @@
 
 A single-file `.bat` script for **Windows 7 and newer** that sets custom folder icons automatically—no installs or third-party tools needed. Just drop it into any folder (like `Movies` or `Games`) and run it.
 
+Inspired by [RightClick-Folder-Icon-Tools (RCFI)](https://github.com/ramdany7/RightClick-Folder-Icon-Tools). This project was created as a simpler solution for Windows 7, since RCFI does not support it.
+
 ## Limitations
 
 * **No built-in WebP / AVIF / HEIC on Windows 7:** Windows 7 doesn't decode modern web formats natively (even if the file ends in `.jpg`). Save them as real `.jpg`/`.png`, or install a Windows WIC codec (such as Google's WebP Codec).
